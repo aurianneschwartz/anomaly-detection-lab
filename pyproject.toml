@@ -1,0 +1,9 @@
+[project]
+name = "laboratoire2-mgl70"
+version = "0.1.0"
+description = "Laboratoire n°2 de MGL70 : Utilisation de l’apprentissage machine pour la détection des anomalies"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.3.3",
+]
